@@ -1,19 +1,19 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Franz Inga — Software Engineering, Backend, Cloud & Quality Engineering" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2942,50:155E75,100:0E7490&height=210&section=header&text=Franz%20Inga&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" alt="Franz Inga" width="100%" />
 </p>
 
-<h3 align="center">Software Engineering · Backend Systems, Cloud & Quality Engineering (V&V)</h3>
+<h3 align="center">Software Engineering · Backend, Cloud & Quality Engineering (V&V)</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FIIS--UNI-Lima%2C%20Per%C3%BA-0F172A?style=for-the-badge&logoColor=white" alt="FIIS-UNI Lima Peru" />
-  <img src="https://img.shields.io/badge/Backend-Python%20%7C%20Go%20%7C%20Java-1E293B?style=for-the-badge" alt="Backend Stack" />
-  <img src="https://img.shields.io/badge/Quality-V%26V%20%7C%20BDD%20%7C%20JMeter-16A34A?style=for-the-badge" alt="Quality Engineering" />
-  <img src="https://img.shields.io/badge/Cloud-Docker%20%7C%20Workers%20%7C%20CI%2FCD-0F172A?style=for-the-badge" alt="Cloud and DevOps" />
+  <img src="https://img.shields.io/badge/FIIS--UNI-Lima%2C%20Per%C3%BA-0F2942?style=for-the-badge" alt="FIIS-UNI Lima Peru" />
+  <img src="https://img.shields.io/badge/Backend-Python%20%7C%20Go%20%7C%20Java-155E75?style=for-the-badge" alt="Backend Stack" />
+  <img src="https://img.shields.io/badge/Cloud-Docker%20%7C%20Workers%20%7C%20CI%2FCD-0E7490?style=for-the-badge" alt="Cloud and DevOps" />
+  <img src="https://img.shields.io/badge/Quality-V%26V%20%7C%20BDD%20%7C%20JMeter-1E293B?style=for-the-badge" alt="Quality Engineering" />
 </p>
 
-Estudiante de **Ingeniería de Software (FIIS – Universidad Nacional de Ingeniería, Lima, Perú)** enfocado en construir sistemas backend confiables, pipelines de calidad automatizados (V&V / CI Quality Gates), arquitectura en la nube y soluciones de IA aplicada.
+Estudiante de **Ingeniería de Software (FIIS – Universidad Nacional de Ingeniería, Lima, Perú)** enfocado en el desarrollo de sistemas backend confiables, arquitectura en la nube, automatización de calidad (*Verification & Validation* / CI Quality Gates) e IA aplicada.
 
-Trabajo con estándares de ingeniería reproducibles: control de versiones limpio, pruebas automatizadas, *Semantic Versioning* y arquitectura documentada para equipos reales.
+Trabajo bajo estándares reproducibles de ingeniería: flujo con Issues y Pull Requests, *Semantic Versioning*, pruebas automatizadas y documentación clara orientada a producción.
 
 ---
 
@@ -37,11 +37,3 @@ Trabajo con estándares de ingeniería reproducibles: control de versiones limpi
 - **Cloud & DevOps:** `Docker` · `GitHub Actions` · `Cloudflare Workers` · `Linux`
 - **Calidad & Pruebas (V&V):** `Pytest` · `BDD / Gherkin` · `Playwright` · `Apache JMeter` · `CI Quality Gates`
 - **Frontend:** `React` · `Angular` · `Astro` · `Tailwind CSS`
-
----
-
-### Estándares de Ingeniería
-
-- **Flujo disciplinado:** Issues → ramas semánticas (`feat/`, `fix/`, `docs/`) → Pull Requests → `SemVer` Releases.
-- **Calidad verificable:** Pruebas automatizadas, análisis estático y revisión de seguridad antes de cada entrega.
-- **Documentación ejecutable:** `README.md` claros, arquitectura explícita y `.env.example` sin secretos expuestos.
